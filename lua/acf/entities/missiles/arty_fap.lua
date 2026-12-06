@@ -54,7 +54,7 @@ Classes.DefineClass("ACF.Missiles.Artillery.MGM-140", "ACF.Missiles.Artillery", 
 	CLASS.Year			= 1991
 	CLASS.ReloadTime	= 90
 	CLASS.ExhaustPos 	= Vector(-83)
-	CLASS.Racks			= { ["ACF.Racks.1xRK"] = true, ["ACF.Racks.2xRK"] = true, ["ACF.Racks.4xRK"] = true}
+	CLASS.Racks			= { ["ACF.Racks.1xRK"] = true}
 	CLASS.Guidances		= { ["ACF.Missiles.Guidance.Dumb"] = true, ["ACF.Missiles.Guidance.Laser"] = true, ["ACF.Missiles.Guidance.GPSGuided"] = true }
 	CLASS.Navigation  	= "ACF.Missiles.Navigation.PN"
 	CLASS.Fuzes			= { ["ACF.Missiles.Fuze.Contact"] = true, ["ACF.Missiles.Fuze.Timed"] = true, ["ACF.Missiles.Fuze.Optical"] = true, ["ACF.Missiles.Fuze.Altitude"] = true, ["ACF.Missiles.Fuze.Cluster"] = true }

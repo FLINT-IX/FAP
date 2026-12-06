@@ -18,33 +18,33 @@ Classes.DefineClass("ACF.Missiles.Tactical.BGM-109", "ACF.Missiles.Tactical", fu
 	CLASS.Name		= "BGM-109 Tomahawk"
 	CLASS.Description	= "Super long range cruise missile with a massive warhead and many guidance types."
 	CLASS.Model		= "models/missiles/fap_tlam_unfolded.mdl"
-	CLASS.Length		= 250 * 2.53
+	CLASS.Length		= 556
 	CLASS.Caliber		= 518
 	CLASS.Mass		= 1600
 	CLASS.Year		= 1983
-	CLASS.ReloadTime	= 12
-	CLASS.ExhaustPos  = Vector(-29)
+	CLASS.ReloadTime	= 120
+	CLASS.ExhaustPos  = Vector(-50)
 	CLASS.Racks		= { ["ACF.Racks.1xRK"] = true }
 	CLASS.Guidances	= { ["ACF.Missiles.Guidance.Dumb"] = true, ["ACF.Missiles.Guidance.GPSGuided"] = true, ["ACF.Missiles.Guidance.GPSTerrainAvoidant"] = true, ["ACF.Missiles.Guidance.GPSAdvanced"] = true}
 	CLASS.Navigation	= "ACF.Missiles.Navigation.PN"
 	CLASS.Fuzes		= { ["ACF.Missiles.Fuze.Contact"] = true, ["ACF.Missiles.Fuze.Optical"] = true }
-	CLASS.Agility		= 0.05
+	CLASS.Agility		= 0.25
 	CLASS.ArmDelay	= 0.25
 	CLASS.Round = {
 		Model           = "models/missiles/fap_tlam_unfolded.mdl",
 		RackModel       = "models/missiles/fap_tlam_folded.mdl",
-		MaxLength       = 250 * 2.53,
+		MaxLength       = 556,
 		Armor           = 30,
 		ProjLength      = 50,
-		PropLength      = 100,
+		PropLength      = 500,
 		Thrust          = 2000000, -- in kg*in/s^2
 		FuelConsumption = 0.01, -- in g/s/f
 		StarterPercent  = 0.05,
 		MaxAgilitySpeed = 100, -- in m/s
-		DragCoef        = 3,
+		DragCoef        = 10,
 		FinMul          = 0.5,
 		GLimit          = 10,
-		TailFinMul      = 0.1,
+		TailFinMul      = 1.5,
 		CanDelayLaunch  = true,
 		ActualLength    = 240,
 		ActualWidth     = 27.5
