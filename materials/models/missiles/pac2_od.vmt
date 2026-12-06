@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+ "$basetexture" "models/missiles/pac2_od.vtf"
+ "$surfaceprop" "metal"
+}

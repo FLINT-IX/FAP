@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+ "$basetexture" "models/missiles/tomahawk_body.vtf"
+ "$surfaceprop" "metal"
+}

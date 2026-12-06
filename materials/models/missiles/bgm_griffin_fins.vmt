@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+ "$basetexture" "models/missiles/bgm_griffin_fins.vtf"
+ "$surfaceprop" "metal"
+}

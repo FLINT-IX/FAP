@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+ "$basetexture" "models/missiles/intake_vent.vtf"
+ "$surfaceprop" "metal"
+}
