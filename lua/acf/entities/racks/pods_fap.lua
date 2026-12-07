@@ -119,3 +119,51 @@ Classes.DefineClass("ACF.Racks.pac2_dual", "ACF.Racks.BaseRack", function(CLASS)
 		{ Name = "missile2", Position = Vector(0, 25, 0) },
 	}
 end)
+
+Classes.DefineClass("ACF.Racks.6xUARRK_XL", "ACF.Racks.BaseRack", function(CLASS)
+	CLASS.Name		= "6x Launch Tube XL"
+	CLASS.Description	= "6-pack of death, used to efficiently carry artillery rockets"
+	CLASS.Model		= "models/missiles/6pod_rk_XL.mdl"
+	CLASS.RackModel	= "models/missiles/6pod_rk_cover_XL.mdl"
+	CLASS.EntType		= "Pod"
+	CLASS.Mass		= 500
+	CLASS.Year		= 1980
+	CLASS.Armor		= 5
+	CLASS.Spread		= 0.04
+	CLASS.Preview = {
+		FOV = 60,
+	}
+
+	CLASS.ProtectMissile = true
+
+	CLASS.MountPoints = {
+		{ Name = "missile1", Position = Vector(0.035, -13.480, 6.84) },
+		{ Name = "missile2", Position = Vector(0.025, 0.03, 6.84) },
+		{ Name = "missile3", Position = Vector(0.025, 13.480, 6.84) },
+		{ Name = "missile4", Position = Vector(0.025, -13.480, -6.84) },
+		{ Name = "missile5", Position = Vector(0.025, 0.03, -6.84) },
+		{ Name = "missile6", Position = Vector(0.025, 13.480, -6.84) },
+	}
+end)
+
+
+Classes.DefineClass("ACF.Racks.6xUARRK_atacms", "ACF.Racks.BaseRack", function(CLASS)
+	CLASS.Name		= "6x Launch Tube ATACMS"
+	CLASS.Description	= "Holds a single MGM-140 missile, hides whether the launcher is carrying rockets or a long-range missile"
+	CLASS.Model		= "models/missiles/6pod_rk_XL.mdl"
+	CLASS.RackModel	= "models/missiles/6pod_rk_cover_atacms.mdl"
+	CLASS.EntType		= "Pod"
+	CLASS.Mass		= 500
+	CLASS.Year		= 1980
+	CLASS.Armor		= 5
+	CLASS.Spread		= 0.04
+	CLASS.Preview = {
+		FOV = 60,
+	}
+
+	CLASS.ProtectMissile = true
+
+	CLASS.MountPoints = {
+		{ Name = "missile1", Position = Vector(0.035, 0, 0) },
+	}
+end)
