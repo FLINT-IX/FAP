@@ -34,8 +34,8 @@ Classes.DefineClass("ACF.Missiles.SurfaceToAir.MIM104DE", "ACF.Missiles.SurfaceT
 		GLimit          = 30,
 		TailFinMul      = 0.005,
 		CanDelayLaunch  = true,
-		ActualLength    = 260,
-		ActualWidth     = 30
+		ActualLength    = 242,
+		ActualWidth     = 27
 	}
 	CLASS.Preview = {
 		Height = 100,
@@ -77,8 +77,8 @@ Classes.DefineClass("ACF.Missiles.SurfaceToAir.MIM104F", "ACF.Missiles.SurfaceTo
 		GLimit          = 30,
 		TailFinMul      = 0.001,
 		CanDelayLaunch  = true,
-		ActualLength    = 260,
-		ActualWidth     = 20
+		ActualLength    = 242,
+		ActualWidth     = 18
 	}
 	CLASS.Preview = {
 		Height = 100,
